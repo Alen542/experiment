@@ -1,0 +1,5 @@
+pyrofork
+playwright
+yt-dlp
+requests
+python-dotenv
