@@ -3,3 +3,4 @@ playwright
 yt-dlp
 requests
 python-dotenv
+tgcrypto
