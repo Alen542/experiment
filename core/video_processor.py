@@ -134,7 +134,7 @@ class VideoProcessor:
             "--cookies", cookie_file,
             "--user-agent", user_agent,
             "--newline",
-            "--concurrent-fragments", "10",
+            "--concurrent-fragments", "13",
             "-f", format_str,
             "-o", temp_mp4,
             m3u8_url
